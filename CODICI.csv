@@ -1,0 +1,23 @@
+Codice;Livello;IdPadre;Profondita;NomeEsteso;Cartella;Crate;DatabaseAccess;Stato
+BASE;02;;1;Livello comune: librerie e definizioni condivise;02_BASE;base;;ATTIVO
+LIB;96;;1;Librerie di servizio: wrapper di librerie esterne e DLL;96_LIB;lib;;PROPOSTO
+CASA;04;;1;Spese di casa;04_CASA;casa;;ATTIVO
+COND;05;;1;Condominio multigestione;05_COND;cond;;PROPOSTO
+LLPP;06;;1;Lavori pubblici;06_LLPP;llpp;;ATTIVO
+PRES;07;;1;Presenze in ufficio;07_PRES;pres;;ATTIVO
+LOTT;08;;1;Lotto (programma di gioco);08_LOTT;lott;;PROPOSTO
+ALTR;09;;1;Altri progetti;09_ALTR;altr;;ATTIVO
+AUTO;04;CASA;2;Gestione spese automobili;04_CASA\04_AUTO;casa_auto;;ATTIVO
+ASSI;04;AUTO;3;Assicurazioni auto;04_CASA\04_AUTO\04_ASSI;casa_auto_assi;04_ASSI_ASSICURAZIONE.mdb;ATTIVO
+BOLL;04;AUTO;3;Bolli auto;04_CASA\04_AUTO\04_BOLL;casa_auto_boll;;ATTIVO
+LIBR;04;AUTO;3;Libretti auto;04_CASA\04_AUTO\04_LIBR;casa_auto_libr;;ATTIVO
+IMUU;04;CASA;2;Gestione spese IMU;04_CASA\04_IMUU;casa_imuu;;PROPOSTO
+SPES;04;CASA;2;Spese generali (enel, gas, acqua, condominio);04_CASA\04_SPES;casa_spes;;PROPOSTO
+TARI;04;CASA;2;Gestione spese TARI;04_CASA\04_TARI;casa_tari;;ATTIVO
+MANU;06;LLPP;2;Servizio manutenzione (da costruire);06_LLPP\06_MANU;llpp_manu;;DA_COSTRUIRE
+PATR;06;LLPP;2;Servizio patrimonio (da costruire);06_LLPP\06_PATR;llpp_patr;;DA_COSTRUIRE
+ANAG;05;COND;2;Anagrafica condominio;05_COND\05_ANAG;cond_anag;;PROPOSTO
+BILA;05;COND;2;Bilancio condominio;05_COND\05_BILA;cond_bila;;PROPOSTO
+MILL;05;COND;2;Millesimi;05_COND\05_MILL;cond_mill;;PROPOSTO
+DF01;05;COND;2;Definizione: codici dei condomini gestiti;05_COND\05_DF01;cond_df01;05_DF01_CODICI.mdb;PROPOSTO
+SQLI;50;;1;Database SQLite dei micro Rust (proposta);50_SQLI;sqli;;PROPOSTO
