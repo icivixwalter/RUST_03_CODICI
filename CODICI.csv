@@ -11,8 +11,8 @@ AUTO;04;CASA;2;Gestione spese automobili;04_CASA\04_AUTO;casa_auto;;ATTIVO
 ASSI;04;AUTO;3;Assicurazioni auto;04_CASA\04_AUTO\04_ASSI;casa_auto_assi;04_ASSI_ASSICURAZIONE.mdb;ATTIVO
 BOLL;04;AUTO;3;Bolli auto;04_CASA\04_AUTO\04_BOLL;casa_auto_boll;;ATTIVO
 LIBR;04;AUTO;3;Libretti auto;04_CASA\04_AUTO\04_LIBR;casa_auto_libr;;ATTIVO
-IMUU;04;CASA;2;Gestione spese IMU;04_CASA\04_IMUU;casa_imuu;;PROPOSTO
-SPES;04;CASA;2;Spese generali (enel, gas, acqua, condominio);04_CASA\04_SPES;casa_spes;;PROPOSTO
+IMU;04;CASA;2;Gestione spese IMU;04_CASA\04_IMU;casa_imu;;PROPOSTO
+SPES;04;CASA;2;Spese generali (enel, gas, acqua, condominio);04_CASA\04_SPES;casa_spes;04_SPES_GE_CASA.mdb;PROPOSTO
 TARI;04;CASA;2;Gestione spese TARI;04_CASA\04_TARI;casa_tari;;ATTIVO
 MANU;06;LLPP;2;Servizio manutenzione (da costruire);06_LLPP\06_MANU;llpp_manu;;DA_COSTRUIRE
 PATR;06;LLPP;2;Servizio patrimonio (da costruire);06_LLPP\06_PATR;llpp_patr;;DA_COSTRUIRE

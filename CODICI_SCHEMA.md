@@ -5,7 +5,7 @@ Stato: **proposta** (2026-12-12), vedi `../PIANO_PROGETTO_RUST.md`, sezione 4.
 Fonte in git: `CODICI.csv` (separatore `;`, UTF-8). Il database `03_CODICI.mdb` è una vista di lavoro: a ogni modifica si riesporta il csv. I `.mdb` non vanno in git.
 
 ## Regole dei codici
-- Macro: livello a 2 cifre (`04`) più codice di 4 lettere (`CASA`); ai livelli di servizio 96-99 il nome ha da 3 a 6 lettere (`LIB`). Micro, anche annidati: 4 lettere.
+- Macro: livello a 2 cifre (`04`) più codice di 3 o 4 lettere (`CASA`); ai livelli di servizio 96-99 il nome ha da 3 a 6 lettere (`LIB`). Micro, anche annidati: 3 o 4 lettere (`AUTO`, `IMU`). Regola in `97_REGOLE\NOMI.md`.
 - Il codice è **unico dentro il macroprogetto**, a qualsiasi profondità: l'identità completa è (`Livello`, `Codice`). `DF01` può esistere in più macro.
 - Codici di tipo: `DFnn` definizioni, `TBnn` archivi, `UTnn` utilità (2 lettere + 2 cifre, numerati per macro). Le definizioni usate da più macro salgono al livello `02`.
 - Cartella: `NN_CODICE`, con il `NN` del macro ripetuto per ogni micro annidato.
@@ -20,15 +20,19 @@ Tutte hanno `ID` (chiave primaria, contatore) e `ATTIVO` (Sì/No), `DATA_INS`, `
 ### CODICI
 | Campo | Tipo | Note |
 |---|---|---|
-| `Codice` | Testo 4 | con `Livello` forma l'**indice unico** (`Livello`, `Codice`) |
+| `NomeCartella` | Testo 20 | nome della cartella secondo le regole (`04_CASA`, `04_AUTO`), ricavato da `Cartella`; **indice unico**; chiave dell'albero |
+| `CartellaPadre` | Testo 20 | `NomeCartella` del padre (`04_CASA` per `04_AUTO`); vuoto per i macro; **relazione** `FK_CODICI_PADRE` verso `NomeCartella` |
+| `Codice` | Testo 4 | 3 o 4 caratteri; con `Livello` forma l'**indice unico** (`Livello`, `Codice`) |
 | `Livello` | Testo 2 | `01`..`99` |
 | `IdPadre` | Testo 4 | `Codice` del padre; vuoto per i macro (relazione con se stessa) |
 | `Profondita` | Byte | 1 macro, 2 micro, 3 sotto-micro, 4 sotto-sotto-micro |
 | `NomeEsteso` | Testo 100 | |
 | `Cartella` | Testo 255 | relativa alla radice, con `\` |
 | `Crate` | Testo 64 | unico in tutto il workspace (`cond_df01`, `lott_df01`) |
-| `DatabaseAccess` | Testo 100 | vuoto se non c'è un `.mdb`; schema `<NN>_<MICR>_<NOME>.mdb` |
+| `DatabaseAccess` | Testo 100 | vuoto se non c'è un `.mdb`; schema `<NN>_<MICR>_<NOME>.mdb`; il file sta nella cartella `MDB` del micro (`97_REGOLE\ACCESS.md`) |
 | `Stato` | Testo 20 | `ATTIVO`, `PROPOSTO`, `DA_COSTRUIRE`, `DISMESSO` |
+
+**Albero master-detail (2026-12-13, richiesta dell'utente):** il sottofoglio dati di `CODICI` è `CODICI` stessa (`CartellaPadre` → `NomeCartella`): ogni riga si apre con il `+` sui suoi figli. La query **`PROGETTI`** mostra solo i macro (`CartellaPadre` vuoto) con lo stesso sottofoglio: `04_CASA` → `04_AUTO` → `04_ASSI`. `NomeCartella` e `CartellaPadre` non stanno nel csv: si ricavano dalla colonna `Cartella` a ogni creazione (`BAT\CREA_CATALOGO_MDB.ps1`, che controlla anche che ogni padre esista).
 
 ### TABELLE (la tabella madre di ogni micro)
 | Campo | Tipo | Note |
