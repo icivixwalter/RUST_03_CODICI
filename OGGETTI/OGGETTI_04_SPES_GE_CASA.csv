@@ -1,0 +1,193 @@
+﻿NomeCompleto;Livello;Codice;NumTab;Tipo;DatabaseAccess;Conforme;Motivo
+P04_SPES_TB00_Frm_01_GESTIONE;04;SPES;0;Frm;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB00_Frm_02_TOTALI_USCITE;04;SPES;0;Frm;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB00_Frm_03_TOTALI_TOTALE_TRASPORTO;04;SPES;0;Frm;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB00_Frm_04_TOTALI_TUTTI_GLI_ANNI;04;SPES;0;Frm;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB00_Mcr_01_CERCA_FORM;04;SPES;0;Mcr;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB00_Mcr_02_CERCA_QUERY_IN_LAVORAZIONE;04;SPES;0;Mcr;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB00_Mcr_03_CERCA_TABELLA_INLAVORAZIONE;04;SPES;0;Mcr;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB00_Mcr_04_ESPORTA_TABELLA;04;SPES;0;Mcr;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB00_Mdl_01_DIRECTORY_TROVADIRECTORY_WINDOWS;04;SPES;0;Mdl;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB00_Mdl_02_DIRECTORY_CONTROLLO_ESISTENZA;04;SPES;0;Mdl;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB00_Mdl_03_DIRECTORY_CREA_NW_DIRECTORY;04;SPES;0;Mdl;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB00_Mdl_04_DIRECTORY_API_WINDOWS_APRIFILE;04;SPES;0;Mdl;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB00_Mdl_05_DIRECTORY_API_MESSAGEBOX;04;SPES;0;Mdl;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB00_Mdl_06_DOS_SHELL_COMANDI_DOS_ASINCRONI;04;SPES;0;Mdl;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB00_Mdl_07_ESPORTA_FILE_XLS;04;SPES;0;Mdl;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB00_Mdl_08_ESPORTA_TABELLE_IN_FILE_ACCESS;04;SPES;0;Mdl;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB00_Mdl_09_FILE_APRI_PDF;04;SPES;0;Mdl;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB00_Mdl_10_FILE_FUNZIONI_CERCA_FILE;04;SPES;0;Mdl;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB00_Mdl_11_FILE_TROVA_PATH_E_FILE;04;SPES;0;Mdl;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB00_Mdl_12_FILE_OGGETTOFILESISTEM;04;SPES;0;Mdl;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB00_Mdl_13_MASTRO_IMPORTA_DA_EXCEL_COLLEGATO;04;SPES;0;Mdl;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB00_Mdl_14_ASSEGNA_NRO_OPERAZ_CAMPO_TABELLA;04;SPES;0;Mdl;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB00_Mdl_15_CALCOLATOTALISPESE;04;SPES;0;Mdl;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB00_Mdl_16_TABELLE_COLLEGATE_CONTROLLO;04;SPES;0;Mdl;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB00_Mdl_17_UTIL_CONTROLLO_OGGETTI_QUERY_DEL_DB;04;SPES;0;Mdl;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB00_Mdl_18_UTIL_CONTROLLO_OGGETTI_TABLE;04;SPES;0;Mdl;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB00_Mdl_19_UTIL_CONTROLLO_ATTRIBUTI_TABELLE;04;SPES;0;Mdl;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB00_Mdl_20_UTIL_LE_VARIABILI_DI_MODULO;04;SPES;0;Mdl;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB00_Mdl_21_UTIL_MODELLI_SEPARATORI;04;SPES;0;Mdl;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB00_Mdl_22_UTIL_GLOBAL_COLORI;04;SPES;0;Mdl;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_Frm_01_MASTRO_ELENCO_DATI;04;SPES;1;Frm;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_Frm_02_RAGGRUPPA_CONTROLLO_ESTERNI_E_TUTTO;04;SPES;1;Frm;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_Frm_03_MASTRO_ARCHIVIO_TUTTO;04;SPES;1;Frm;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_Frm_04_TOTALI_PER_VOCE_USCITE;04;SPES;1;Frm;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_Frm_05_TOTALE_GPL;04;SPES;1;Frm;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_Frm_06_TOTALE_BENZINA;04;SPES;1;Frm;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_Frm_07_TOTALE_GASOLIO;04;SPES;1;Frm;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_Frm_08_TOTALE_BOLLI;04;SPES;1;Frm;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_Frm_09_TOTALE_ASSICURAZIONE;04;SPES;1;Frm;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_Frm_10_TOTALE_MANUTENZIONE;04;SPES;1;Frm;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_Frm_11_TOTALE_ABBONAM_TRENO;04;SPES;1;Frm;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_Frm_12_TOTALE_AUTOSTRADA;04;SPES;1;Frm;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_Frm_13_TOTALI_SOMMA_TOTALI;04;SPES;1;Frm;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_Frm_14_TOTALI_GRUPPO_DESCR_OPER_ANNO_CORRENTE;04;SPES;1;Frm;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_Frm_15_TOTALI_GRUPPO_ANNO_CORRENTE_DETTAGLIO;04;SPES;1;Frm;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_Frm_16_TOTALI_PER_SPESA;04;SPES;1;Frm;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_Frm_17_TOTALI_GRUPPO_ANNI;04;SPES;1;Frm;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_Frm_18_TOTALI_TUTTI_ANNI_E_TOTALI;04;SPES;1;Frm;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_Frm_19_MASTRO_ELENCO_E_PARAM;04;SPES;1;Frm;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_Frm_20_TOTALI_CODICI_SPESA_ANNO_CORRENTE;04;SPES;1;Frm;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_MASTRO;04;SPES;1;Tbl;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_QryDlt_01_DELETE_MASTRO;04;SPES;1;QryDlt;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_QryIns_01_MASTRO_TMP_A_MASTRO;04;SPES;1;QryIns;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_QrySlc_01_AFFITTO_TOTALI;04;SPES;1;QrySlc;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_QrySlc_02_AFFITTO_DETTAGLIO;04;SPES;1;QrySlc;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_QrySlc_03_MASTRO_ARCHIVIO_TUTTO;04;SPES;1;QrySlc;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_QrySlc_04_MASTRO_CAMPO_A_DESCR_OPER;04;SPES;1;QrySlc;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_QrySlc_05_MASTRO_CAMPO_A_ID_KEY;04;SPES;1;QrySlc;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_QrySlc_06_MASTRO_CAMPO_A_OPER_GIOR;04;SPES;1;QrySlc;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_QrySlc_07_MASTRO_TOTALI_USCITE_PER_VOCE;04;SPES;1;QrySlc;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_QrySlc_08_USCITE_TOTALI_GPL;04;SPES;1;QrySlc;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_QrySlc_09_USCITE_TOTALI_VISUALIZZA_GPL;04;SPES;1;QrySlc;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_QrySlc_10_USCITE_TOTALI_BENZINA;04;SPES;1;QrySlc;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_QrySlc_11_USCITE_TOTALI_VISUALIZZA_BENZINA;04;SPES;1;QrySlc;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_QrySlc_12_USCITE_TOTALI_GASOLIO;04;SPES;1;QrySlc;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_QrySlc_13_USCITE_TOTALI_VISUALIZZA_GASOLIO;04;SPES;1;QrySlc;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_QrySlc_14_USCITE_TOTALI_BOLLI;04;SPES;1;QrySlc;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_QrySlc_15_USCITE_TOTALI_VISUALIZZA_BOLLI;04;SPES;1;QrySlc;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_QrySlc_16_USCITE_TOTALI_ASSICURAZIONE;04;SPES;1;QrySlc;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_QrySlc_17_USCITE_TOTALI_VISUALIZZA_ASSICURAZIONE;04;SPES;1;QrySlc;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_QrySlc_18_USCITE_TOTALI_MANUTENZIONE;04;SPES;1;QrySlc;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_QrySlc_19_USCITE_TOTALI_VISUALIZZA_MANUTENZIONE;04;SPES;1;QrySlc;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_QrySlc_20_USCITE_TOTALI_ABBONAMENTI_TRENO;04;SPES;1;QrySlc;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_QrySlc_21_USCITE_TOTALI_VISUALIZZA_TRENO;04;SPES;1;QrySlc;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_QrySlc_22_USCITE_TOTALI_PEDAGGI_AUTOSTRADA;04;SPES;1;QrySlc;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_QrySlc_23_USCITE_TOTALI_VISUALIZZA_AUTOSTRADA;04;SPES;1;QrySlc;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_QrySlc_24_USCITE_TOTALI;04;SPES;1;QrySlc;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_QrySlc_25_USCITE_TOTALI_QRYANNIDATA;04;SPES;1;QrySlc;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_QrySlc_26_TOTALE_VACANZE_2018;04;SPES;1;QrySlc;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_QrySlc_27_TOTALE_VACANZE_2018_PARZIALI;04;SPES;1;QrySlc;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_QrySlc_28_TOTALE_VACANZE_2018_DETTAGLIO;04;SPES;1;QrySlc;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_QrySlc_29_TOTALI_COMPLESSIVI_TUTTI_GLI_ANNI;04;SPES;1;QrySlc;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_QrySlc_30_TOTALE_DEFINITIVO;04;SPES;1;QrySlc;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_QrySlc_31_GRUPPO_DESCR_OPER_DEFINIZIONI;04;SPES;1;QrySlc;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_QrySlc_32_GRUPPO_DESCR_OPER_ANNO_CORRENTE;04;SPES;1;QrySlc;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_QrySlc_33_GRUPPO_ANNO_CORRENTE_SUB_DETTAGLIO;04;SPES;1;QrySlc;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_QrySlc_34_TOTALI_PER_SPESA;04;SPES;1;QrySlc;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_QrySlc_35_TOTALI_ARCHIVIO_PER_SPESA;04;SPES;1;QrySlc;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_QrySlc_36_MASTRO_PARAM;04;SPES;1;QrySlc;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_QrySlc_37_MASTRO_ELENCO_DATI_E_PARM;04;SPES;1;QrySlc;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_QrySlc_38_RAGGRUPP_TUTTI_COD_SPESA;04;SPES;1;QrySlc;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_QrySlc_39_RAGGRUPP_TUTTI_ANNI_E_TOTALI;04;SPES;1;QrySlc;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_QrySlc_40_RAGGRUPP_TUTTI_COD_SPESA_ANNO_CORRENTE;04;SPES;1;QrySlc;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_QrySlc_41_RAGGRUPP_TUTTI_MANUTENZIONE;04;SPES;1;QrySlc;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_QrySlc_42_MASTRO;04;SPES;1;QrySlc;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_QrySlc_43_MASTRO_ARCHIVIO_TUTTO;04;SPES;1;QrySlc;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_QrySlc_44_MASTRO_CORRENTE;04;SPES;1;QrySlc;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_QrySlc_45_INSERT_MASTRO_A_ARCHIVIO_CONTROLLO;04;SPES;1;QrySlc;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_QrySlc_46_MASTRO_ELENCO_E_PARAM;04;SPES;1;QrySlc;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_QrySlc_47_RICERCA_NOTE_CAMPITABELLA;04;SPES;1;QrySlc;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_QrySlc_48_RICERCA_NOTE;04;SPES;1;QrySlc;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_QrySlc_49_RICERCA_NOTE_1PR;04;SPES;1;QrySlc;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_QrySlc_50_RICERCA_DESCR_OPER_1PR;04;SPES;1;QrySlc;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_QryUpd_01_AGGIORNA_MASTRO_DA_TMP;04;SPES;1;QryUpd;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_QryUpd_02_AGGIORNA_CAMPO_A_ID_KEY;04;SPES;1;QryUpd;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_QryUpd_03_AGGIORNA_CAMPO_A_ORA_AGG;04;SPES;1;QryUpd;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_Rpt_01_TOTALI_SPESE_ANNUALI;04;SPES;1;Rpt;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB01_Rpt_02_MASTRO_TOTALI_USCITE_PER_VOCE;04;SPES;1;Rpt;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB02_Frm_01_MASTRO_TMP;04;SPES;2;Frm;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB02_MASTRO_TMP;04;SPES;2;Tbl;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB02_QryDlt_01_DELETE_MASTRO_TMP;04;SPES;2;QryDlt;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB02_QryIns_01_MASTRO_ARCHIVIO_A_MASTRO_TMP;04;SPES;2;QryIns;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB02_QrySlc_01_MASTRO_TMP;04;SPES;2;QrySlc;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB03_MASTRO_PARAM;04;SPES;3;Tbl;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB03_QryDlt_01_DELETE_MASTRO_PARAM;04;SPES;3;QryDlt;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB04_MASTRO_ARCHIVIO;04;SPES;4;Tbl;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB04_QryIns_01_INSERT_MASTRO_A_ARCHIVIO;04;SPES;4;QryIns;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB04_QrySlc_01_MASTRO_ARCHIVIO;04;SPES;4;QrySlc;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB10_POSTA_MOVIM;04;SPES;10;Tbl;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB20_FINECO_MOVIM;04;SPES;20;Tbl;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB30_INTESA_MOVIM;04;SPES;30;Tbl;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB51_DEF_CODICI;04;SPES;51;Tbl;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB51_QrySlc_01_DEFINIZ_CODICI;04;SPES;51;QrySlc;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB51_QrySlc_02_DEFINIZ_UNION_CODICI;04;SPES;51;QrySlc;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB52_DEF_TIPO_OPER;04;SPES;52;Tbl;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB54_DEF_DESCR_OPER;04;SPES;54;Tbl;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB54_QrySlc_01_DESCR_OPER;04;SPES;54;QrySlc;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB55_DEF_ANNI;04;SPES;55;Tbl;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB55_QrySlc_01_ANNO;04;SPES;55;QrySlc;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB57_DEF_ELENCO_SPESE;04;SPES;57;Tbl;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB57_QryIns_01_NUOVE_DEFINIZIONI_SPESE_DA_MASTRO;04;SPES;57;QryIns;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB58_DEF_CODICI_BANCA;04;SPES;58;Tbl;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB58_QrySlc_01_CODICI_BANCA;04;SPES;58;QrySlc;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB58_QrySlc_02_ESTRAI_CAMPO_OPERAZIONE_BANCA;04;SPES;58;QrySlc;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB59_DEF_CODICE_ATTIV;04;SPES;59;Tbl;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB85_MESSAGGI_TMP;04;SPES;85;Tbl;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB85_QryDlt_01_DELETE_MESSAGGI_IN_TMP;04;SPES;85;QryDlt;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB85_QryIns_01_INSERT_ACCODOMESSAGGI_IN_TMP;04;SPES;85;QryIns;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB85_QrySlc_01_SELECT_MESSAGGI_TMP;04;SPES;85;QrySlc;04_SPES_GE_CASA.mdb;Si;
+P04_SPES_TB85_Rpt_01_MESSAGGI_TMP;04;SPES;85;Rpt;04_SPES_GE_CASA.mdb;Si;
+ZZ_CODICI_SPESA_VS01_N01;;;;QrySlc;04_SPES_GE_CASA.mdb;No;oggetto di prova ZZ_ (mai nella versione consegnata), manca il prefisso P<NN>_<MICR>_
+ZZ_CODICI_SPESA_VU01_N01;;;;QrySlc;04_SPES_GE_CASA.mdb;No;oggetto di prova ZZ_ (mai nella versione consegnata), manca il prefisso P<NN>_<MICR>_
+ZZ_CODICI_TIPO_OPER_VS01_N01;;;;QrySlc;04_SPES_GE_CASA.mdb;No;oggetto di prova ZZ_ (mai nella versione consegnata), manca il prefisso P<NN>_<MICR>_
+ZZ_DEF_QryDF01_DEFINIZ_CODICI;;;;QrySlc;04_SPES_GE_CASA.mdb;No;oggetto di prova ZZ_ (mai nella versione consegnata), manca il prefisso P<NN>_<MICR>_
+ZZ_DEF01_DEFINIZ_CODICI;;;;Tbl;04_SPES_GE_CASA.mdb;No;oggetto di prova ZZ_ (mai nella versione consegnata), manca il prefisso P<NN>_<MICR>_
+ZZ_DEF02_TIPO_OPER;;;;Tbl;04_SPES_GE_CASA.mdb;No;oggetto di prova ZZ_ (mai nella versione consegnata), manca il prefisso P<NN>_<MICR>_
+ZZ_Errori_di_incollamento;;;;Tbl;04_SPES_GE_CASA.mdb;No;oggetto di prova ZZ_ (mai nella versione consegnata), manca il prefisso P<NN>_<MICR>_
+ZZ_esporta_2;;;;Mcr;04_SPES_GE_CASA.mdb;No;oggetto di prova ZZ_ (mai nella versione consegnata), manca il prefisso P<NN>_<MICR>_
+ZZ_GE_CASA_Frm01_M01_GESTIONE_02;;;;Frm;04_SPES_GE_CASA.mdb;No;oggetto di prova ZZ_ (mai nella versione consegnata), manca il prefisso P<NN>_<MICR>_
+ZZ_GE_CASA_Frm01_TOTALI_N01_M01_TOTALI_USCITE_old;;;;Frm;04_SPES_GE_CASA.mdb;No;data o _OLD nel nome (le versioni stanno in git), oggetto di prova ZZ_ (mai nella versione consegnata), manca il prefisso P<NN>_<MICR>_
+ZZ_GE_CASA_FrmTb02_S01_MASTRO_TMP_eliminare;;;;Frm;04_SPES_GE_CASA.mdb;No;oggetto di prova ZZ_ (mai nella versione consegnata), manca il prefisso P<NN>_<MICR>_
+ZZ_GE_CASA_Tb01_MASTRO;;;;Tbl;04_SPES_GE_CASA.mdb;No;oggetto di prova ZZ_ (mai nella versione consegnata), manca il prefisso P<NN>_<MICR>_
+ZZ_GE_CASA_Tb01_MASTRO_ErroriEsportazione;;;;Tbl;04_SPES_GE_CASA.mdb;No;oggetto di prova ZZ_ (mai nella versione consegnata), manca il prefisso P<NN>_<MICR>_
+ZZ_GE_CASA_Tb01_MASTRO_ErroriEsportazione1;;;;Tbl;04_SPES_GE_CASA.mdb;No;oggetto di prova ZZ_ (mai nella versione consegnata), manca il prefisso P<NN>_<MICR>_
+ZZ_GE_CASA_Tb01_MASTRO_ErroriEsportazione2;;;;Tbl;04_SPES_GE_CASA.mdb;No;oggetto di prova ZZ_ (mai nella versione consegnata), manca il prefisso P<NN>_<MICR>_
+ZZ_GE_CASA_Tb01_MASTRO_NW;;;;Tbl;04_SPES_GE_CASA.mdb;No;oggetto di prova ZZ_ (mai nella versione consegnata), manca il prefisso P<NN>_<MICR>_
+ZZ_GE_CASA_TB01_MASTRO_TMP;;;;Tbl;04_SPES_GE_CASA.mdb;No;oggetto di prova ZZ_ (mai nella versione consegnata), manca il prefisso P<NN>_<MICR>_
+ZZ_GE_CASA_Tb01_MASTRO_XLS;;;;Lnk;04_SPES_GE_CASA.mdb;No;oggetto di prova ZZ_ (mai nella versione consegnata), manca il prefisso P<NN>_<MICR>_, nome diverso dall'origine (GE_CASA_Tb01_MASTRO$)
+ZZ_GE_CASA_Tb02_MASTRO_TMP;;;;Tbl;04_SPES_GE_CASA.mdb;No;oggetto di prova ZZ_ (mai nella versione consegnata), manca il prefisso P<NN>_<MICR>_
+ZZ_GE_CASA_Tb02_MASTRO_TMP_ErroriEsportazione;;;;Tbl;04_SPES_GE_CASA.mdb;No;oggetto di prova ZZ_ (mai nella versione consegnata), manca il prefisso P<NN>_<MICR>_
+ZZ_JavaQuery;;;;QrySlc;04_SPES_GE_CASA.mdb;No;oggetto di prova ZZ_ (mai nella versione consegnata), manca il prefisso P<NN>_<MICR>_
+ZZ_JavaQuery_old;;;;QrySlc;04_SPES_GE_CASA.mdb;No;data o _OLD nel nome (le versioni stanno in git), oggetto di prova ZZ_ (mai nella versione consegnata), manca il prefisso P<NN>_<MICR>_
+ZZ_MACRO_MDL02_convertita;;;;Mdl;04_SPES_GE_CASA.mdb;No;oggetto di prova ZZ_ (mai nella versione consegnata), manca il prefisso P<NN>_<MICR>_
+ZZ_Macro1;;;;Mcr;04_SPES_GE_CASA.mdb;No;oggetto di prova ZZ_ (mai nella versione consegnata), manca il prefisso P<NN>_<MICR>_
+ZZ_MODELLO_Qry01_01_01_EstrazioneCampi;;;;QrySlc;04_SPES_GE_CASA.mdb;No;oggetto di prova ZZ_ (mai nella versione consegnata), manca il prefisso P<NN>_<MICR>_
+ZZ_MODELLO_Qry01_04_RAGGRUPP_Tutti_COD_SPESA;;;;QrySlc;04_SPES_GE_CASA.mdb;No;oggetto di prova ZZ_ (mai nella versione consegnata), manca il prefisso P<NN>_<MICR>_
+ZZ_MODELLO_Qry01_60_01_Aggiorna_campo;;;;QryUpd;04_SPES_GE_CASA.mdb;No;oggetto di prova ZZ_ (mai nella versione consegnata), manca il prefisso P<NN>_<MICR>_
+ZZ_MODELLO_Qry01_70_01_Accoda;;;;QryIns;04_SPES_GE_CASA.mdb;No;oggetto di prova ZZ_ (mai nella versione consegnata), manca il prefisso P<NN>_<MICR>_
+ZZ_MODELLO_Qry01_80_01_DELETE_TABELLA;;;;QryDlt;04_SPES_GE_CASA.mdb;No;oggetto di prova ZZ_ (mai nella versione consegnata), manca il prefisso P<NN>_<MICR>_
+ZZ_MODELLO_Tb01_TABELLA;;;;Tbl;04_SPES_GE_CASA.mdb;No;oggetto di prova ZZ_ (mai nella versione consegnata), manca il prefisso P<NN>_<MICR>_
+ZZ_Modulo1;;;;Mdl;04_SPES_GE_CASA.mdb;No;oggetto di prova ZZ_ (mai nella versione consegnata), manca il prefisso P<NN>_<MICR>_
+ZZ_Modulo2_TAB_CONTROLL_ControlloPagine;;;;Mdl;04_SPES_GE_CASA.mdb;No;oggetto di prova ZZ_ (mai nella versione consegnata), manca il prefisso P<NN>_<MICR>_
+ZZ_Query1;;;;QrySlc;04_SPES_GE_CASA.mdb;No;oggetto di prova ZZ_ (mai nella versione consegnata), manca il prefisso P<NN>_<MICR>_
+ZZ_Query1_parametri;;;;QrySlc;04_SPES_GE_CASA.mdb;No;oggetto di prova ZZ_ (mai nella versione consegnata), manca il prefisso P<NN>_<MICR>_
+ZZ_Query10;;;;QryIns;04_SPES_GE_CASA.mdb;No;oggetto di prova ZZ_ (mai nella versione consegnata), manca il prefisso P<NN>_<MICR>_
+ZZ_Query11;;;;QrySlc;04_SPES_GE_CASA.mdb;No;oggetto di prova ZZ_ (mai nella versione consegnata), manca il prefisso P<NN>_<MICR>_
+ZZ_Query2;;;;QryUpd;04_SPES_GE_CASA.mdb;No;oggetto di prova ZZ_ (mai nella versione consegnata), manca il prefisso P<NN>_<MICR>_
+ZZ_Query2_r;;;;QrySlc;04_SPES_GE_CASA.mdb;No;oggetto di prova ZZ_ (mai nella versione consegnata), manca il prefisso P<NN>_<MICR>_
+ZZ_Query3;;;;QrySlc;04_SPES_GE_CASA.mdb;No;oggetto di prova ZZ_ (mai nella versione consegnata), manca il prefisso P<NN>_<MICR>_
+ZZ_Query4;;;;QrySlc;04_SPES_GE_CASA.mdb;No;oggetto di prova ZZ_ (mai nella versione consegnata), manca il prefisso P<NN>_<MICR>_
+ZZ_Query5;;;;QrySlc;04_SPES_GE_CASA.mdb;No;oggetto di prova ZZ_ (mai nella versione consegnata), manca il prefisso P<NN>_<MICR>_
+ZZ_Query6;;;;QryUpd;04_SPES_GE_CASA.mdb;No;oggetto di prova ZZ_ (mai nella versione consegnata), manca il prefisso P<NN>_<MICR>_
+ZZ_Query7;;;;QryIns;04_SPES_GE_CASA.mdb;No;oggetto di prova ZZ_ (mai nella versione consegnata), manca il prefisso P<NN>_<MICR>_
+ZZ_Query8;;;;QryIns;04_SPES_GE_CASA.mdb;No;oggetto di prova ZZ_ (mai nella versione consegnata), manca il prefisso P<NN>_<MICR>_
+ZZ_Query9;;;;QryUpd;04_SPES_GE_CASA.mdb;No;oggetto di prova ZZ_ (mai nella versione consegnata), manca il prefisso P<NN>_<MICR>_
+ZZ_SEGNALIBRI_Tb01_CARTELLE;;;;Tbl;04_SPES_GE_CASA.mdb;No;oggetto di prova ZZ_ (mai nella versione consegnata), manca il prefisso P<NN>_<MICR>_
+ZZ_test;;;;Tbl;04_SPES_GE_CASA.mdb;No;oggetto di prova ZZ_ (mai nella versione consegnata), manca il prefisso P<NN>_<MICR>_
+ZZ_TEST_Qry_CREAZIONE_TABELLA;;;;Qry?;04_SPES_GE_CASA.mdb;No;oggetto di prova ZZ_ (mai nella versione consegnata), manca il prefisso P<NN>_<MICR>_
+ZZ_TEST_Qry_INSERT_CICCIO;;;;QryIns;04_SPES_GE_CASA.mdb;No;oggetto di prova ZZ_ (mai nella versione consegnata), manca il prefisso P<NN>_<MICR>_
+ZZ_TEST_Qry_INSERT_LILLO;;;;QryIns;04_SPES_GE_CASA.mdb;No;oggetto di prova ZZ_ (mai nella versione consegnata), manca il prefisso P<NN>_<MICR>_
+ZZ_TEST_Qry_INSERT_PIPPO;;;;QryIns;04_SPES_GE_CASA.mdb;No;oggetto di prova ZZ_ (mai nella versione consegnata), manca il prefisso P<NN>_<MICR>_
+ZZ_TEST_Qry01_01_ContatoreProgressivo;;;;QrySlc;04_SPES_GE_CASA.mdb;No;oggetto di prova ZZ_ (mai nella versione consegnata), manca il prefisso P<NN>_<MICR>_
