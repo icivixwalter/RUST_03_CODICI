@@ -16,8 +16,12 @@ SPES;04;CASA;2;Spese generali (enel, gas, acqua, condominio);04_CASA\04_SPES;cas
 TARI;04;CASA;2;Gestione spese TARI;04_CASA\04_TARI;casa_tari;;ATTIVO
 MANU;06;LLPP;2;Servizio manutenzione (da costruire);06_LLPP\06_MANU;llpp_manu;;DA_COSTRUIRE
 PATR;06;LLPP;2;Servizio patrimonio (da costruire);06_LLPP\06_PATR;llpp_patr;;DA_COSTRUIRE
-ANAG;05;COND;2;Anagrafica condominio;05_COND\05_ANAG;cond_anag;;PROPOSTO
-BILA;05;COND;2;Bilancio condominio;05_COND\05_BILA;cond_bila;;PROPOSTO
-MILL;05;COND;2;Millesimi;05_COND\05_MILL;cond_mill;;PROPOSTO
+ANAG;05;COND;2;Anagrafica condominio;05_COND\05_ANAG;cond_anag;05_ANAG_DATI.mdb;PROPOSTO
+BILA;05;COND;2;Bilancio condominio;05_COND\05_BILA;cond_bila;05_BILA_BILANCIO.mdb;PROPOSTO
+MILL;05;COND;2;Millesimi;05_COND\05_MILL;cond_mill;05_MILL_GESTIONE.mdb;PROPOSTO
 DF01;05;COND;2;Definizione: codici dei condomini gestiti;05_COND\05_DF01;cond_df01;05_DF01_CODICI.mdb;PROPOSTO
+MAST;05;COND;2;MASTER condominio: gestione multicondominio e multianno (Access);05_COND\05_MAST;cond_mast;05_MAST_GESTIONE.accdb;PROPOSTO
+GIUR;05;COND;2;Dati giuridici del condominio (vecchio Access, fonte del MASTER);05_COND\05_GIUR;cond_giur;05_GIUR_DATI.mdb;PROPOSTO
+PREV;05;COND;2;Preventivo condominio (vecchio Access, fonte del MASTER);05_COND\05_PREV;cond_prev;05_PREV_PREVENTIVO.mdb;PROPOSTO
+CONS;05;COND;2;Consuntivo condominio (vecchio Access, fonte del MASTER);05_COND\05_CONS;cond_cons;05_CONS_CONSUNTIVO.mdb;PROPOSTO
 SQLI;50;;1;Database SQLite dei micro Rust (proposta);50_SQLI;sqli;;PROPOSTO
